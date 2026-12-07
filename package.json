@@ -1,6 +1,6 @@
 {
   "name": "5w-logger",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "5w logger library",
   "main": "dist/5w-logger.js",
   "author": "Juhani Hakosalo",
@@ -16,31 +16,31 @@
     "test": "mocha --require ts-node/register src/*.spec.ts src/**/*.spec.ts"
   },
   "dependencies": {
-    "uuid": "14.0.2"
+    "uuid": "14.0.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/chai": "5.2.3",
     "@types/mocha": "10.0.10",
-    "@types/node": "26.6.4",
+    "@types/node": "26.6.11",
     "chai": "6.3.0",
-    "globals": "^17.12.0",
-    "mocha": "11.8.0",
+    "globals": "^17.15.0",
+    "mocha": "12.0.3",
     "ts-node": "10.9.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.68.0",
-    "@typescript-eslint/parser": "^8.68.0",
-    "@typescript-eslint/eslint-plugin": "^8.68.0",
+    "typescript-eslint": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "eslint-plugin-functional": "^10.0.1"
   },
-  "x-overrides-note": "Keep these overrides while Mocha 11.x is in use; remove after upgrading to Mocha 12 stable or newer.",
+  "x-mocha-overrides-note": "Keep patched glob and minimatch overrides until Mocha supports these versions upstream.",
   "x-deepmerge-ts-override-note": "Use patched deepmerge-ts 8.0.2 to avoid downgrading eslint-plugin-functional.",
   "overrides": {
     "brace-expansion@>=4.0.0 <5.0.12": "5.0.12",
     "deepmerge-ts": "8.0.2",
     "mocha": {
-      "diff": "8.0.4",
-      "serialize-javascript": "7.0.7"
+      "glob": "14.0.6",
+      "minimatch": "11.0.10"
     }
   }
 }

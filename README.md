@@ -1,5 +1,17 @@
 # 5w Logger
 
+## Development
+
+Run `npm install`, `npm run build`, and `npm test`.
+
+Mocha 12 requires Node.js `^20.19.0 || >=22.12.0`; CI uses Node.js 24.
+Mocha-scoped overrides pin patched glob and minimatch versions until Mocha
+supports them upstream. Recheck these overrides when upgrading Mocha.
+
+Keep TypeScript within the peer dependency range supported by typescript-eslint.
+Version 8.74.0 requires TypeScript `>=4.8.4 <6.1.0`, so this project pins
+TypeScript 6.0.3. Do not bypass this constraint with `--force` or `--legacy-peer-deps`.
+
 ## How to use
 
 ```javascript
